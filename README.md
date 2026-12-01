@@ -1,4 +1,5 @@
 # 🐕 React Watchdog
+<img width="800" height="500" alt="watchdog-dashboard" src="https://github.com/user-attachments/assets/283ac36b-e62d-42a3-877a-63649f6b21c2" />
 
 **React Watchdog** is a production-ready, lightweight, self-hosted frontend monitoring tool. It captures runtime JavaScript errors and unhandled promise rejections from React applications and provides a sleek dashboard for visualization and debugging.
 
